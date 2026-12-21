@@ -1,9 +1,20 @@
-# Local SEO Schema (TypeScript)
+# Schéma SEO local (TypeScript)
 
-Strict, zero-dependency TypeScript builders for `ProfessionalService`, `OfferCatalog`, and `FAQPage` JSON-LD structured data.
+## Français
+Générateurs TypeScript stricts et sans dépendance pour les données structurées JSON-LD `ProfessionalService` et `FAQPage`.
 
-## Why
-Clean structured data helps Google and AI search engines accurately understand your service area, packages, and frequently asked questions without bloated plugins.
+### Pourquoi
+Des données structurées propres aident Google et les moteurs de recherche IA à comprendre avec précision votre zone de service, vos coordonnées et votre foire aux questions, sans extension lourde.
 
-## License
-MIT — Maintained by [Freelance Niko](https://freelanceniko.com) (Montreal, QC).
+---
+
+## English
+Strict, zero-dependency TypeScript builders for `ProfessionalService` and `FAQPage` JSON-LD structured data.
+
+### Why
+Clean structured data helps Google and AI search engines accurately understand your service area, contact details, and frequently asked questions without bloated plugins.
+
+---
+
+## Licence / License
+MIT — Maintenu par [Freelance Niko](https://freelanceniko.com) (Montréal, QC).
